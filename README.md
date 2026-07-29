@@ -35,6 +35,7 @@ GitHub/npm only render this file by default, so here's everything else:
   bundled color-table demo.
 * **[Contribution guide](CONTRIBUTION.md)** - local setup, project layout,
   and how to submit a change.
+* **[Changelog](CHANGELOG.md)** - notable changes per version.
 * **[License](LICENSE)** - MIT.
 
 ## Requirements
