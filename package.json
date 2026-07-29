@@ -9,23 +9,28 @@
   "type": "module",
   "main": "./src/colorific.cjs",
   "exports": {
-    "import": "./src/colorific.js",
-    "default": "./src/colorific.cjs"
+    ".": {
+      "import": "./src/colorific.js",
+      "require": "./src/colorific.cjs",
+      "default": "./src/colorific.cjs"
+    }
   },
+  "files": [
+    "src"
+  ],
   "license": "MIT",
   "bin": {},
   "directories": {
     "src": "./src"
   },
-  "dependencies": {},
   "devDependencies": {
-    "auto-changelog": "^2.2.0",
-    "chai": "^4.2.0",
-    "mocha": "^8.1.1"
+    "auto-changelog": "^2.6.0",
+    "chai": "^6.2.2",
+    "mocha": "^11.7.6"
   },
   "engines": {
-    "node": ">= 0.12.x",
-    "npm": ">= 6.14.x"
+    "node": ">=18.18.0",
+    "npm": ">=9.0.0"
   },
   "scripts": {
     "version": "npx auto-changelog --package --template keepachangelog && git add CHANGELOG.md",

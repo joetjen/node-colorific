@@ -1,5 +1,12 @@
 /**
  * Module dependencies
+ *
+ * The actual implementation lives in `colorific.cjs` (plain CommonJS, so it
+ * can be `require()`d directly by consumers who aren't using ESM). This
+ * file is a thin ES Module wrapper around it: it re-exposes the default
+ * tagger as both a default export and re-exports the named helpers
+ * (`create` and the predefined tag-format constants) individually, so ESM
+ * consumers can do `import cc, { create, SGML } from 'colorific'`.
  */
 
 import colorific from './colorific.cjs';
