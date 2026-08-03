@@ -23,7 +23,7 @@ Instructions for AI agents working in this Node.js codebase.
 
 - Treat every documentation surface touched by a change as part of that change, not optional polish — JSDoc comments, README, guides, changelog, code comments explaining non-obvious behavior. None of it is allowed to go stale.
 - Keep the JSDoc-style comments in `src/colorific.cjs` accurate; they describe *why* the regex/stack machinery is built the way it is, which isn't obvious from the code alone.
-- Update external docs in sync with code changes, in the same commit/PR, whenever behavior, exports, or supported Node versions change: [README.md](README.md), [TUTORIAL.md](TUTORIAL.md), [CHEATSHEET.md](CHEATSHEET.md), [EXAMPLES.md](EXAMPLES.md), [QUICKSTART.md](QUICKSTART.md), [CONTRIBUTION.md](CONTRIBUTION.md).
+- Update external docs in sync with code changes, in the same commit/PR, whenever behavior, exports, or supported Node versions change: [README.md](README.md), [TUTORIAL.md](TUTORIAL.md), [CHEATSHEET.md](CHEATSHEET.md), [EXAMPLES.md](EXAMPLES.md), [QUICKSTART.md](QUICKSTART.md), [CONTRIBUTING.md](CONTRIBUTING.md).
 - Update `CHANGELOG.md` for every user-facing change, following [Keep a Changelog](https://keepachangelog.com/):
   - Add entries under `[Unreleased]` as you work.
   - Releases are cut with `npm version <major|minor|patch>`, which runs `auto-changelog` to regenerate the file from commit history and move `[Unreleased]` under a version heading — don't hand-roll that step.

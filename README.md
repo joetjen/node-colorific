@@ -33,7 +33,7 @@ GitHub/npm only render this file by default, so here's everything else:
   supported ANSI code, in table form.
 * **[Examples](EXAMPLES.md)** - copy-pasteable snippets, including the
   bundled color-table demo.
-* **[Contribution guide](CONTRIBUTION.md)** - local setup, project layout,
+* **[Contribution guide](CONTRIBUTING.md)** - local setup, project layout,
   and how to submit a change.
 * **[Changelog](CHANGELOG.md)** - notable changes per version.
 * **[License](LICENSE)** - MIT.
@@ -79,12 +79,12 @@ npm test
 Runs the [Mocha](https://mochajs.org/)/[Chai](https://www.chaijs.com/) suite
 in `spec/`, covering every predefined tag format, every supported ANSI code,
 custom tag formats, nesting/compression behaviour and the CommonJS/ESM entry
-points. See the [Contribution guide](CONTRIBUTION.md) for more.
+points. See the [Contribution guide](CONTRIBUTING.md) for more.
 
 ## Contributing
 
 Issues and pull requests are welcome - see the
-[Contribution guide](CONTRIBUTION.md) for how to get set up, or jump straight
+[Contribution guide](CONTRIBUTING.md) for how to get set up, or jump straight
 to [github.com/joetjen/node-colorific/issues](https://github.com/joetjen/node-colorific/issues).
 
 ## License
