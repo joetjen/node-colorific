@@ -36,7 +36,7 @@ GitHub/npm only render this file by default, so here's everything else:
 * **[Contribution guide](CONTRIBUTING.md)** - local setup, project layout,
   and how to submit a change.
 * **[Changelog](CHANGELOG.md)** - notable changes per version.
-* **[License](LICENSE)** - MIT.
+* **[License](LICENSE)** - Apache-2.0.
 
 ## Requirements
 
@@ -89,4 +89,4 @@ to [github.com/joetjen/node-colorific/issues](https://github.com/joetjen/node-co
 
 ## License
 
-[MIT](LICENSE) © 2013-2026 [Jan Oetjen](mailto:oetjenj@gmail.com)
+[Apache-2.0](LICENSE) © 2013-2026 [Jan Oetjen](mailto:oetjenj@gmail.com)
