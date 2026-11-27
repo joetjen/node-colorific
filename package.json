@@ -2,7 +2,7 @@
   "name": "colorific",
   "version": "0.2.0",
   "private": false,
-  "author": "Jan Oetjen <oetjenj@gmail.com> (http://phexter.net)",
+  "author": "Jan Oetjen <joetjen.riveting388@passmail.net> (http://joetjen.net)",
   "description": "Text coloring (with ANSI) for nodejs",
   "homepage": "https://github.com/joetjen/node-colorific",
   "contributors": {},
@@ -44,7 +44,7 @@
   },
   "bugs": {
     "url": "https://github.com/joetjen/node-colorific/issues",
-    "email": "oetjenj@gmail.com"
+    "email": "joetjen.riveting388@passmail.net"
   },
   "keywords": [
     "ansi",

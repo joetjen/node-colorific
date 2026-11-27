@@ -89,4 +89,4 @@ to [github.com/joetjen/node-colorific/issues](https://github.com/joetjen/node-co
 
 ## License
 
-[MIT](LICENSE) © 2013-2026 [Jan Oetjen](mailto:oetjenj@gmail.com)
+[MIT](LICENSE) © 2013-2026 [Jan Oetjen](mailto:joetjen.riveting388@passmail.net)
